@@ -1,11 +1,11 @@
 # Statements
 * Each card MUST have unique ID in set scope
 * ID MAY be used for saving and sharing roasters
-* Cards with same names, types, descriptions and contents MAY have different IDs in different sets
+* Cards with same names, types, kinds, descriptions and contents MAY have different IDs in different sets
 * ID SHOULD be as short as possible
 # How it builds
-`card_type-wave_name-card_number`
-`card_type` MUST contains on of next values:
+`card_kind-wave_name-card_number`
+`card_kind` MUST contains on of next values:
 
 **Battle mode:**
 * u (Uint)
