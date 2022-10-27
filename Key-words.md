@@ -1,1 +1,2 @@
-Key words
+Card kind –
+Card type –
