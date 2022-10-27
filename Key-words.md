@@ -1,2 +1,3 @@
-Card kind –
-Card type –
+* Card kind –
+* Card type –
+* Card header –
