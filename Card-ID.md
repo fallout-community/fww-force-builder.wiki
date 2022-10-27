@@ -6,7 +6,7 @@
 # How it builds
 `card_kind-wave_name-card_number`
 
-`card_kind` MUST contains on of next values:
+1. `card_kind` MUST contains on of next values:
 
 **Battle mode:**
 * u (Uint)
@@ -39,5 +39,6 @@
 * s (Stranger)
 * cr (Creature)
 * q (Quest)
-`wave_name` – The wave when card was added. MUST Contains at least one character and MUST NOT contain '-' character. Usually it SHOULD be a number form 1 to 99, but sometimes it MAY contains 0 or other symbols, include character.
-`card_number` – The number on card by order. MUST Contains at least one number. MUST be in range from 1 to 99. SHOULD NOT contains leading zeros.
+
+2. `wave_name` – The wave when card was added. MUST Contains at least one character and MUST NOT contain '-' character. Usually it SHOULD be a number form 1 to 99, but sometimes it MAY contains 0 or other symbols, include character.
+3. `card_number` – The number on card by order. MUST Contains at least one number. MUST be in range from 1 to 99. SHOULD NOT contains leading zeros.
