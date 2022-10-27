@@ -5,6 +5,7 @@
 * ID SHOULD be as short as possible
 # How it builds
 `card_kind-wave_name-card_number`
+
 `card_kind` MUST contains on of next values:
 
 **Battle mode:**
