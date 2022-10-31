@@ -26,6 +26,7 @@
   * jk (Junk)
   * md (Mods)
   * gr (Gear)
+  * tr (Turret)
   * ss (Subsystem)
 * h (Heroic)
 * l (Leader)
