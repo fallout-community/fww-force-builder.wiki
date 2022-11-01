@@ -1,3 +1,7 @@
+## Common
+* Roster –
+* Force –
+* Force builder
 ## Card
 * Card name –
 * Card kind –
