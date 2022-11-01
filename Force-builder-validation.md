@@ -1,13 +1,20 @@
 This article describe flows, steps and order of applying validation rules.
+For quick navigation use right panel → → →
 
 # Flow: Adding a card to the roster.
 Below is one of the options for how to exclude cards from the list of available cards. However, this order can be changed to suit the responsiveness of the application: this can be affected by common user behaviors, attribute variability in cards, and card storage data structures.
+
+
 ## Unit
 ### Step 1: Show only appropriate cards
 1. Exclude unit cards that do not fit the user filter faction: ...
 1. Exclude unit cards that do not fit the faction (if faction chosen for roster): ...
 1. Exclude unit cards that do not fit the reference list by type (if faction chosen for roster): ...
 1. Exclude unit cards that do not fit the reference list by name(if faction chosen for roster): ...
+
+### Step 2. Validating the card selected by the user before adding it to the registry
+
+
 ## Item
 ### Step 1: Show only appropriate cards
 1. Exclude item cards that do not fit the faction: ...
@@ -23,7 +30,8 @@ Below is one of the options for how to exclude cards from the list of available 
 1. Error if selected card do not fit restrictions on the other card: ...
 1. Error if selected card do not fit restrictions on the perc card: ...
 1. Error if selected card do not fit restrictions on the leader card: ...
-1. Error if selected card do not fit the uniqueness limits: For each unique item in the library that passed the previous filters, validation is performed according to the uniqueness dictionary as if the item were nested in a unit card. (Test case: 'NCR VETERAN RANGER' + Sole survivor + 2 x Anti-Materiel Rifle + 2 x Ranger Sequoia)
+1. Error if selected card do not fit the uniqueness limits: For each unique item in the library that passed the previous filters, validation is performed according to the uniqueness dictionary as if the item were nested in a unit card. (Test case: 'NCR VETERAN RANGER' + 'LIEUTENANT GOROBETS' + 2 x Anti-Materiel Rifle + 2 x Ranger Sequoia)
+
 ## Mods
 ### Step 1: Show only appropriate cards
 1. Exclude item cards that do not fit card kind: ...
@@ -31,18 +39,23 @@ Below is one of the options for how to exclude cards from the list of available 
 1. Exclude item cards that do not fit restrictions on the other item card: ...
 1. Exclude item cards that do not fit restrictions on the perc card: ...
 1. Exclude item cards that do not fit restrictions on the leader card: ...
+
+### Step 2. Validating the card selected by the user before adding it to the registry
+
+
 ## Perc
 ### Step 1: Show only appropriate cards
+### Step 2. Validating the card selected by the user before adding it to the registry
 ## Leader
 ### Step 1: Show only appropriate cards
+### Step 2. Validating the card selected by the user before adding it to the registry
 ## Heroic
 ### Step 1: Show only appropriate cards
+### Step 2. Validating the card selected by the user before adding it to the registry
 
-
-
-## Validating of whole roster flow
-### Unit
-### Item
-### Perc
-### Leader
-### Heroic
+# Validating of whole roster flow. Using after sync library
+1. Leader
+1. Unit
+1. Perc
+1. Item
+1. Heroic
