@@ -4,7 +4,7 @@ This article contains information about cards, their kinds and structure.
 ### Unit card
 ```
 {
-    'id': string,    //u-wave_name-card_number
+    'id': string,    //template:u-wave_name-card_number
     'name': string,
     'faction_ids': [number, number] //id from factions in current set, Optional (Default:[])
     'unit_type': number, //enum, Optional(Default:0=None)
