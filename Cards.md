@@ -10,7 +10,7 @@ This article contains information about cards, their kinds and structure.
     'unit_type': number, //enum, Optional(Default:0=None)
     'unit_type_icon_override': number, //enum, Optional (Default:0=None)
     'cost': number, //Greater than 0
-    'img': string, //name of file **with** extension
+    'img': string, //name of file with extension
     'speed': number, //enum 0 - cross\none, 2=Orange, 4=Yellow, 6=Red, 8=Green, 10=Blue, 12=Black
     'charge': number, //enum
     'unique': true //Optional (Default:false)
