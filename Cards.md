@@ -1,20 +1,39 @@
 This article contains information about cards, their kinds and structure.
-
+## Icons on a card
+## Images on a card
+## Text formatting on a card
+## Text semantic on a crd
 ## Card entities
 ### Unit card
 ```
 {
-    'id': string,    //template:u-wave_name-card_number
+    'id': string,    //template: "u-<wave_name>-<card_number>"
     'name': string,
     'faction_ids': [number, number] //id from factions in current set, Optional (Default:[])
     'unit_type': number, //enum, Optional(Default:0=None)
     'unit_type_icon_override': number, //enum, Optional (Default:0=None)
     'cost': number, //Greater than 0
-    'img': string, //name of file with extension
+    'img': string, //name of file with extension, Optional (Default:'')
     'speed': number, //enum 0 - cross\none, 2=Orange, 4=Yellow, 6=Red, 8=Green, 10=Blue, 12=Black
     'charge': number, //enum
     'unique': true //Optional (Default:false)
     'legendary': true //Optional (Default:false)
+    'special:' {
+        'sv': number,
+        'sk': [number, number], //array of enums, represent skill icons, Optional (Default: []), max length: 4 items
+        'pv': number,
+        'pk': [number, number], //array of enums, represent skill icons, Optional (Default: []), max length: 4 items
+        'ev': number,
+        'ek': [number, number], //array of enums, represent skill icons, Optional (Default: []), max length: 4 items
+        'cv': number,
+        'ck': [number, number], //array of enums, represent skill icons, Optional (Default: []), max length: 4 items
+        'iv': number,
+        'ik': [number, number], //array of enums, represent skill icons, Optional (Default: []), max length: 4 items
+        'av': number,
+        'ak': [number, number], //array of enums, represent skill icons, Optional (Default: []), max length: 4 items
+        'lv': number,
+        'lk': [number, number] //array of enums, represent skill icons, Optional (Default: []), max length: 4 items
+    }
 }
 ```
 There is dividing card by kind. Card kind is combination of card's type (e.g. Item card) and subtype which represents by Icon in The Header (e.g. Pistol icon).
