@@ -1,4 +1,4 @@
 # Sync source path
 # Language
-# Reset forces
+# Delete all forces
 # Reset library
