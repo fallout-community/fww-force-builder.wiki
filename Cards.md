@@ -33,6 +33,12 @@ This article contains information about cards, their kinds and structure.
         'ak': [number, number], //array of enums, represent skill icons, Optional (Default: []), max length: 4 items
         'lv': number,
         'lk': [number, number] //array of enums, represent skill icons, Optional (Default: []), max length: 4 items
+    },
+    'armor':
+    {
+        'p': [number, number], //
+        'e': [number, number],
+        'r': [number, number]
     }
 }
 ```
