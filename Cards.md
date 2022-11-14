@@ -20,24 +20,25 @@ This article contains information about cards, their kinds and structure.
     'legendary': true                    // Optional (Default:false)
     'special:' {
         'sv': number,           // Optional (Default: 0)
-        'sk': [number, number], // array of enums, represent skill icons, Optional (Default: []), max length: 4 items
+        'sk': [number, number], // Array of enums, represent icons, Optional (Default: []), max length: 4 items
         'pv': number,           // Optional (Default: 0)
-        'pk': [number, number], // array of enums, represent skill icons, Optional (Default: []), max length: 4 items
+        'pk': [number, number], // Array of enums, represent icons, Optional (Default: []), max length: 4 items
         'ev': number,           // Optional (Default: 0)
-        'ek': [number, number], // array of enums, represent skill icons, Optional (Default: []), max length: 4 items
+        'ek': [number, number], // Array of enums, represent icons, Optional (Default: []), max length: 4 items
         'cv': number,           // Optional (Default: 0)
-        'ck': [number, number], // array of enums, represent skill icons, Optional (Default: []), max length: 4 items
+        'ck': [number, number], // Array of enums, represent icons, Optional (Default: []), max length: 4 items
         'iv': number,           // Optional (Default: 0)
-        'ik': [number, number], // array of enums, represent skill icons, Optional (Default: []), max length: 4 items
+        'ik': [number, number], // Array of enums, represent icons, Optional (Default: []), max length: 4 items
         'av': number,           // Optional (Default: 0)
-        'ak': [number, number], // array of enums, represent skill icons, Optional (Default: []), max length: 4 items
+        'ak': [number, number], // Array of enums, represent icons, Optional (Default: []), max length: 4 items
         'lv': number,           // Optional (Default: 0)
-        'lk': [number, number]  // array of enums, represent skill icons, Optional (Default: []), max length: 4 items
+        'lk': [number, number]  // Array of enums, represent icons, Optional (Default: []), max length: 4 items
     },
-    'par': [number, number], // first element: Phys.Armor Rating, second element: Phys.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
-    'ear': [number, number], // first element: En.Armor Rating, second element: En.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
-    'rar': [number, number], // first element: Rad.Armor Rating, second element: Rad.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
-    ''
+    'par': [number, number],    // first element: Phys.Armor Rating, second element: Phys.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
+    'ear': [number, number],    // first element: En.Armor Rating, second element: En.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
+    'rar': [number, number],    // first element: Rad.Armor Rating, second element: Rad.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
+    'description': string,      // Optional (Default:''), replaceable tags in {{tag}}
+    'bottom': [number, number]  // Optional (Default:[]), Array of enums, represent icons
 }
 ```
 There is dividing card by kind. Card kind is combination of card's type (e.g. Item card) and subtype which represents by Icon in The Header (e.g. Pistol icon).
