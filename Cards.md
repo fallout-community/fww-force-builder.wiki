@@ -39,7 +39,7 @@ This article contains information about cards, their kinds and structure.
         'e': [number, number],    // first element: En.Armor Rating, second element: En.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
         'r': [number, number],    // first element: Rad.Armor Rating, second element: Rad.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
     },
-    'description': string,      // Optional (Default:''), replaceable tags in {{tag}}
+    'description': string,      // Optional (Default:''), replaceable tags in {{number}}
     'bottom': [number, number]  // Optional (Default:[]), Array of enums, represent icons
 }
 ```
