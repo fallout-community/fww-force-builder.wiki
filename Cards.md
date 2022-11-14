@@ -41,7 +41,7 @@ This article contains information about cards, their kinds and structure.
         'r': [number],    // first element: Rad.Armor Rating, second element: Rad.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
     },
     'description': [string],    // Optional (Default:''), replaceable tags in {{number}}, each item - new bullet
-    'icons': [number]           // Optional (Default:[]), Array of enums (icons), max length: 4 items, without awareness icon
+    'icons': [number]           // Optional (Default:[]), Array of enums (icons), max length: 7.Items without awareness icon
 }
 ```
 There is dividing card by kind. Card kind is combination of card's type (e.g. Item card) and subtype which represents by Icon in The Header (e.g. Pistol icon).
