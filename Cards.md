@@ -14,8 +14,8 @@ This article contains information about cards, their kinds and structure.
     'unit_type': number,                 // Enum, Optional(Default:0=None)
     'unit_type_icon_override': number,   // Enum, Optional (Default:0=None)
     'img': string,                       // Name of file with extension, Optional (Default:'')
-    'speed': number,                     // Enum 0 - cross\none, 2=Orange, 4=Yellow, 6=Red, 8=Green, 10=Blue, 12=Black
-    'charge': number,                    // Enum 0 - cross\none, 2=Orange, 4=Yellow, 6=Red, 8=Green, 10=Blue, 12=Black
+    'speed': number,                     // Enum
+    'charge': number,                    // Enum
     'unique': true                       // Optional (Default:false)
     'legendary': true                    // Optional (Default:false)
     'special:' {
