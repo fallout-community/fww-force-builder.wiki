@@ -36,9 +36,9 @@ This article contains information about cards, their kinds and structure.
     },
     'armor':
     {
-        'p': [number, number], //
-        'e': [number, number],
-        'r': [number, number]
+        'p': [number, number], // first element: Armor Rating, second element: Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
+        'e': [number, number], // first element: Armor Rating, second element: Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
+        'r': [number, number]  // first element: Armor Rating, second element: Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
     }
 }
 ```
