@@ -10,37 +10,38 @@ This article contains information about cards, their kinds and structure.
     'id': string,                        // Mandatory, Template: "u-<wave_name>-<card_number>"
     'name': string,                      // Mandatory
     'cost': number,                      // Mandatory, value greater than 0
-    'faction_ids': [number, number]      // Id from factions in current set, Optional (Default:[])
-    'unit_type': number,                 // Enum, Optional(Default:0=None)
-    'unit_type_icon_override': number,   // Enum, Optional (Default:0=None)
+    'awareness': number,                 // Mandatory, enum (rulers)
+    'speed': number,                     // Mandatory, enum (rulers)
+    'charge': number,                    // Mandatory, enum (rulers)
+    'faction_ids': [number]              // Id from factions in current set, Optional (Default:[])
+    'unit_type': number,                 // Enum (Unit type), Optional (Default:0=None)
+    'unit_type_icon_override': number,   // Enum (Unit type), Optional (Default:0=None)
     'img': string,                       // Name of file with extension, Optional (Default:'')
-    'speed': number,                     // Enum
-    'charge': number,                    // Enum
     'unique': true                       // Optional (Default:false)
     'legendary': true                    // Optional (Default:false)
     'special:' {
         'sv': number,           // Optional (Default: 0)
-        'sk': [number, number], // Array of enums, represent icons, Optional (Default: []), max length: 4 items
+        'sk': [number],         // Array of enums (icons), Optional (Default: []), max length: 4 items
         'pv': number,           // Optional (Default: 0)
-        'pk': [number, number], // Array of enums, represent icons, Optional (Default: []), max length: 4 items
+        'pk': [number],         // Array of enums (icons), Optional (Default: []), max length: 4 items
         'ev': number,           // Optional (Default: 0)
-        'ek': [number, number], // Array of enums, represent icons, Optional (Default: []), max length: 4 items
+        'ek': [number],         // Array of enums (icons), Optional (Default: []), max length: 4 items
         'cv': number,           // Optional (Default: 0)
-        'ck': [number, number], // Array of enums, represent icons, Optional (Default: []), max length: 4 items
+        'ck': [number],         // Array of enums (icons), Optional (Default: []), max length: 4 items
         'iv': number,           // Optional (Default: 0)
-        'ik': [number, number], // Array of enums, represent icons, Optional (Default: []), max length: 4 items
+        'ik': [number],         // Array of enums (icons), Optional (Default: []), max length: 4 items
         'av': number,           // Optional (Default: 0)
-        'ak': [number, number], // Array of enums, represent icons, Optional (Default: []), max length: 4 items
+        'ak': [number],         // Array of enums (icons), Optional (Default: []), max length: 4 items
         'lv': number,           // Optional (Default: 0)
-        'lk': [number, number]  // Array of enums, represent icons, Optional (Default: []), max length: 4 items
+        'lk': [number]          // Array of enums (icons), Optional (Default: []), max length: 4 items
     },
     'armor': {
-        'p': [number, number],    // first element: Phys.Armor Rating, second element: Phys.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
-        'e': [number, number],    // first element: En.Armor Rating, second element: En.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
-        'r': [number, number],    // first element: Rad.Armor Rating, second element: Rad.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
+        'p': [number],    // first element: Phys.Armor Rating, second element: Phys.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
+        'e': [number],    // first element: En.Armor Rating, second element: En.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
+        'r': [number],    // first element: Rad.Armor Rating, second element: Rad.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
     },
-    'description': string,      // Optional (Default:''), replaceable tags in {{number}}
-    'bottom': [number, number]  // Optional (Default:[]), Array of enums, represent icons
+    'description': [string],    // Optional (Default:''), replaceable tags in {{number}}, each item - new bullet
+    'icons': [number]           // Optional (Default:[]), Array of enums (icons), max length: 4 items, without awareness icon
 }
 ```
 There is dividing card by kind. Card kind is combination of card's type (e.g. Item card) and subtype which represents by Icon in The Header (e.g. Pistol icon).
