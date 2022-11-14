@@ -34,9 +34,11 @@ This article contains information about cards, their kinds and structure.
         'lv': number,           // Optional (Default: 0)
         'lk': [number, number]  // Array of enums, represent icons, Optional (Default: []), max length: 4 items
     },
-    'par': [number, number],    // first element: Phys.Armor Rating, second element: Phys.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
-    'ear': [number, number],    // first element: En.Armor Rating, second element: En.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
-    'rar': [number, number],    // first element: Rad.Armor Rating, second element: Rad.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
+    'armor': {
+        'p': [number, number],    // first element: Phys.Armor Rating, second element: Phys.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
+        'e': [number, number],    // first element: En.Armor Rating, second element: En.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
+        'r': [number, number],    // first element: Rad.Armor Rating, second element: Rad.Strong Armor. Optional (Default: []), max length: 2 items, values greater than 0
+    },
     'description': string,      // Optional (Default:''), replaceable tags in {{tag}}
     'bottom': [number, number]  // Optional (Default:[]), Array of enums, represent icons
 }
