@@ -14,6 +14,7 @@
 * 3=Robot
 * 4=Synt
 * 5=Enclave
+* 6=Ghoul
 * 10=Gunner0
 * 11=Gunner1
 * 12=Gunner2
