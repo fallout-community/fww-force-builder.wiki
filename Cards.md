@@ -63,3 +63,4 @@ Also there are special cards which cant be added to force:
 Each card has a cost, but few of then have 0 cost.
 
 Each card has a header, which contains Name, background color and item. Also UI represent of header can contains special symbols: heroic, uniqueness, leadership, unit type (or limitations).
+### Item card
